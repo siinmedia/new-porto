@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anggeraji.web.id/sitemap.xml

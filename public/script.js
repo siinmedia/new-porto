@@ -43,11 +43,7 @@ if (slider) {
     return slideWidth + gap;
   };
 
-  let sliderActive = false;
-
   const loadVisibleFrames = () => {
-    if (!sliderActive) return;
-
     const step = getStep();
     const currentIndex = Math.min(slides.length - 1, Math.max(0, Math.round(track.scrollLeft / step)));
     slides.slice(currentIndex, currentIndex + 4).forEach((slide) => {
@@ -55,19 +51,11 @@ if (slider) {
     });
   };
 
-  if ('IntersectionObserver' in window) {
-    const sectionObserver = new IntersectionObserver((entries, observer) => {
-      if (!entries.some((entry) => entry.isIntersecting)) return;
-      sliderActive = true;
-      loadVisibleFrames();
-      observer.disconnect();
-    }, { rootMargin: '400px 0px', threshold: 0.01 });
-
-    sectionObserver.observe(slider);
-  } else {
-    sliderActive = true;
-    loadVisibleFrames();
-  }
+  slides.slice(0, 4).forEach((slide) => {
+    const frame = slide.querySelector('iframe');
+    frame.loading = 'eager';
+    loadFrame(frame);
+  });
 
   const updateControls = () => {
     const step = getStep();
@@ -101,4 +89,5 @@ if (slider) {
 
   totalLabel.textContent = String(slides.length).padStart(2, '0');
   updateControls();
+  loadVisibleFrames();
 }
