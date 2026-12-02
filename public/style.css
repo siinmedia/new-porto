@@ -275,11 +275,11 @@ nav a:hover, .footer-inner a:hover { color: var(--accent); text-decoration: unde
 #work { border-top: 0; padding-top: 0; }
 #work .section-heading h2 { font-family: var(--headline); font-weight: 700; }
 .project-tabs { display: flex; flex-wrap: wrap; }
-.project-tabs a { color: #13251f; background: #79d9b7; padding: .65rem clamp(.6rem, 2.5vw, 1.65rem); text-decoration: none; font: 500 clamp(.58rem, 1.25vw, .75rem)/1.3 var(--mono); text-transform: uppercase; clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 100%, 0 100%); }
-.project-tabs a:nth-child(2) { color: #26141c; background: #f578a5; }
+.project-tabs a { color: #fff; background: #79d9b7; padding: .65rem clamp(.6rem, 2.5vw, 1.65rem); text-decoration: none; font: 500 clamp(.58rem, 1.25vw, .75rem)/1.3 var(--mono); text-transform: uppercase; clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 100%, 0 100%); }
+.project-tabs a:nth-child(2) { color: #fff; background: #f578a5; }
 .project-tabs a:nth-child(3) { color: #fff; background: #3558d4; }
 .project-tabs a:nth-child(4) { background: var(--ink); }
-.project-tabs a:nth-child(5) { color: #211e18; background: var(--yellow); }
+.project-tabs a:nth-child(5) { color: #fff; background: var(--yellow); }
 .project-tabs a:hover { text-decoration: underline; }
 .projects { display: grid; }
 .project {
