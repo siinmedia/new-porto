@@ -129,6 +129,9 @@ nav a:hover, .footer-inner a:hover { color: var(--accent); text-decoration: unde
 .hero-line { margin: 1.55rem auto 1rem; font: 700 clamp(1.65rem, 4.1vw, 3.65rem)/1.05 var(--headline); letter-spacing: -.06em; }
 .hero-line span { color: #e43275; }
 
+.hero-actions { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; }
+.button-secondary { background: var(--yellow); color: var(--ink); }
+.button-secondary span { background: var(--ink); color: var(--yellow); }
 .button {
   display: inline-flex;
   align-items: center;
