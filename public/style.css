@@ -96,7 +96,7 @@ nav a:hover, .footer-inner a:hover { color: var(--accent); text-decoration: unde
 }
 .hero-content { min-width: 0; }
 
-.handwritten { font: 400 1rem/1.5 Kalam, cursive; }
+.handwritten { font: 400 1.35rem/1.5 Kalam, cursive; }
 .hero-note { margin-bottom: .65rem; text-decoration: underline; text-underline-offset: .27em; }
 .name-scene { position: relative; width: max-content; max-width: 100%; margin-inline: auto; }
 
